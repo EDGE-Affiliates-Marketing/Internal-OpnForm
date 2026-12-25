@@ -1,3 +1,5 @@
+> Archived (Dec 2026). This repository is no longer used. EDGE Affiliates / DEV Group company operations, setup, policies, skills and the Claude plugin marketplace now live in https://github.com/EDGE-Affiliates-Marketing/edge-operations. Do not add new work here.
+
 # OpnForm
 
 <p align="center">
